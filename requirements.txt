@@ -1,0 +1,6 @@
+streamlit>=1.50,<2
+pandas>=2.2
+plotly>=5.24
+reportlab>=4.0
+jinja2>=3.1
+scikit-learn>=1.7.2
